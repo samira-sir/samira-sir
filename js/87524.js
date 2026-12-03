@@ -15233,4 +15233,28 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1VRFXxqYmnRYW1ZWLDJ0w1t9OH_qEW197/preview',
     title: '2026-11-27 - Grade 10 History Paper Class Part 2'
   },
+    {
+    class: '7',
+    subject: 'History',
+    date: '2026-12-01',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1UbDFiCSxY_cWGhkrmJiKbH-xgW_fhoP3/preview',
+    title: '2026-12-01 - Grade 7 History Class Part 1'
+  },
+  {
+    class: '7',
+    subject: 'History',
+    date: '2026-12-01',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/12StURYwNAbODzjb6FmduoM7d5U8lehgw/preview',
+    title: '2026-12-01 - Grade 7 History Class Part 2'
+  },
+  {
+    class: '7',
+    subject: 'History',
+    date: '2026-12-01',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1jzMEVfXK9wX6TEdLUJqulof_GvAuEJnm/preview',
+    title: '2026-12-01 - Grade 7 History Class Part 3'
+  },
 ];
