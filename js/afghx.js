@@ -516,4 +516,10 @@ const credentials = {
       { name: "geography", grade: 11 },
     ],
   },
+senudi: {
+    password: "Senudi987",
+    subjects: [
+      { name: "history", grade: 11 },
+    ],
+  },
 };
