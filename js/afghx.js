@@ -344,6 +344,7 @@ const credentials = {
   januth: { password: "2013", subjects: [{ name: "history", grade: 10 }] },
   naveesha: { password: "20121010", subjects: [{ name: "history", grade: 10 }] },
   kalani: { password: "777", subjects: [{ name: "history", grade: 10 }] },
+  lakni: { password: "lochana25", subjects: [{ name: "history", grade: 10 }] },
   senuka: {
     password: "123123",
     subjects: [
