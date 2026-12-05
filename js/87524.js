@@ -15257,4 +15257,76 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1jzMEVfXK9wX6TEdLUJqulof_GvAuEJnm/preview',
     title: '2026-12-01 - Grade 7 History Class Part 3'
   },
+    {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-05',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1X7SHKt_GziejYoCWfBpE3f3x7R6hjW1_/preview',
+    title: '2026-12-05 - Grade 10 History Class Part 1'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-05',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1wl3NJzIrbfMdWY_wlKMS0IZZ9apEWrk2/preview',
+    title: '2026-12-05 - Grade 10 History Class Part 2'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-05',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1zXJOpyTbJ_S0fCyJEn1l8aabXVM8mGtc/preview',
+    title: '2026-12-05 - Grade 10 History Class Part 3'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2026-12-04',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1dA8LK7vK3KhpE9ubtVLsjxIaEpDXWRbI/preview',
+    title: '2026-12-04 - Grade 11 History Paper Class Part 1'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2026-12-04',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/10Fe3AiXQx7QQssJeuB26YMj-AiuaLXis/preview',
+    title: '2026-12-04 - Grade 11 History Paper Class Part 2'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2026-12-04',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1awvgSrjKTAunAU-2jltYDNXwZqqx5URr/preview',
+    title: '2026-12-04 - Grade 11 History Paper Class Part 3'
+  },
+  {
+    class: '11',
+    subject: 'History',
+    date: '2026-12-03',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1TecD-Kz4RHmIk71NcfBkdkaSKuehVDdU/preview',
+    title: '2026-12-03 - Grade 11 History Class Part 1'
+  },
+  {
+    class: '11',
+    subject: 'History',
+    date: '2026-12-03',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/16sVuck7Hvaq-z-iqsaXbhSN9TjKH7vwV/preview',
+    title: '2026-12-03 - Grade 11 History Class Part 2'
+  },
+  {
+    class: '11',
+    subject: 'History',
+    date: '2026-12-03',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1Q1rPuZjEabnZ24X2japNDjfoI7FEv_9P/preview',
+    title: '2026-12-03 - Grade 11 History Class Part 3'
+  },
 ];
