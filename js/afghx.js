@@ -114,6 +114,7 @@ const credentials = {
       { name: "geography", grade: 7 },
       { name: "history", grade: 7 },
     ],
+    yumeth: { password: '1520', subjects: [{"name":"history","grade":"7"},{"name":"geography","grade":"7"}] },
   },
   manuthi: { password: "2016", subjects: [{ name: "history", grade: 7 }] },
   thiven: { password: "thiven123", subjects: [{ name: "history", grade: 7 }] },
