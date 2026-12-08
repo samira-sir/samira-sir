@@ -285,7 +285,7 @@ const credentials = {
     seyhiru: { password: "2014", subjects: [{ name: "history", grade: 9 }] },
       seyhiru: { password: "2014", subjects: [{ name: "history", grade: 9 }] },
       nishen: { password: "nishen123", subjects: [{ name: "geography", grade: 9 }] },
-  kashif: { password: '15112013', subjects: [{"name":"history","grade":"9"}] },
+  kashif: { password: '15112013', subjects: [{"name":"geography","grade":"9"}] },
   dinura: {
     password: "Bd7@Lr2%",
     subjects: [
