@@ -286,6 +286,7 @@ const credentials = {
       seyhiru: { password: "2014", subjects: [{ name: "history", grade: 9 }] },
       nishen: { password: "nishen123", subjects: [{ name: "geography", grade: 9 }] },
   kashif: { password: '15112013', subjects: [{"name":"geography","grade":"9"}] },
+  lelum: { password: 'lelum2013', subjects: [{"name":"history","grade":"9"}] },
   dinura: {
     password: "Bd7@Lr2%",
     subjects: [
@@ -353,6 +354,7 @@ const credentials = {
   naveesha: { password: "20121010", subjects: [{ name: "history", grade: 10 }] },
   kalani: { password: "777", subjects: [{ name: "history", grade: 10 }] },
   lakni: { password: "lochana25", subjects: [{ name: "history", grade: 10 }] },
+   krishal: { password: 'Krishal2012', subjects: [{"name":"history","grade":"10"}] },
   dheemantha: { password: '20110910', subjects: [{"name":"history","grade":"11"}] },
   senuka: {
     password: "123123",
