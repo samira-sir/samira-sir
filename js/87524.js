@@ -15473,4 +15473,20 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1payAjPZUjspe2-sXN1GuXZPLP5AvLkqw/preview',
     title: '2026-12-09 - Grade 11 Geography Class Part 3'
   },
+    {
+    class: '9',
+    subject: 'Geography',
+    date: '2026-12-03',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1okJr_raKDGMoIEAP_IAcP4g4duyeMXXE/preview',
+    title: '2026-12-03 - Grade 9 Geography Class Part 1'
+  },
+  {
+    class: '9',
+    subject: 'Geography',
+    date: '2026-12-03',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1_oRDy49ZowePZMuSuAK_KooyCnbzaEai/preview',
+    title: '2026-12-03 - Grade 9 Geography Class Part 2'
+  },
 ];
