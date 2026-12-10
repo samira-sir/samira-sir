@@ -198,6 +198,7 @@ const credentials = {
   },
   anusara: { password: "2014", subjects: [{ name: "history", grade: 8 }] },
   vethuja : { password: '423', subjects: [{"name":"history","grade":"8"},{"name":"geography","grade":"8"}] },
+  dinuki8: { password: '1230', subjects: [{"name":"history","grade":"8"},{"name":"geography","grade":"8"}] },
   kavitha: {
     password: "kavitha123",
     subjects: [
