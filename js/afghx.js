@@ -121,6 +121,7 @@ const credentials = {
   amiru: { password: "amiru123", subjects: [{ name: "history", grade: 7 }] },
   yeshvinth: { password: "smyeshvinth", subjects: [{ name: "history", grade: 7 }] },
   sayumi7: { password: 'Sayumi@2015', subjects: [{"name":"history","grade":"7"}] },
+  ranidi: { password: 'ranidi@123', subjects: [{"name":"geography","grade":"7"}] },
   senuji: {
     password: "shiran",
     subjects: [
