@@ -468,12 +468,8 @@ const credentials = {
       { name: "history Paper", grade: 11 },
     ],
   },
-  binuga: {
-    password: "2010",
-    subjects: [
-      { name: "geography", grade: 11 },
-    ],
-  },
+  sandil: { password: 'sandil2011', subjects: [{"name":"history","grade":"11"}] },
+
 
 senudi: {
     password: "Senudi987",
