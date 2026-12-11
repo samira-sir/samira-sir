@@ -183,6 +183,7 @@ const credentials = {
   savain: { password: "2014", subjects: [{ name: "history", grade: 8 }] },
   nivein: { password: "man@2014", subjects: [{ name: "history", grade: 8 }] },
   danuka: { password: "2014", subjects: [{ name: "history", grade: 8 }] },
+  nethuni: { password: '319927', subjects: [{"name":"history","grade":"8"},{"name":"geography","grade":"8"}] },
   pramudi: {
     password: "1989",
     subjects: [
