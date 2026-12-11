@@ -15489,4 +15489,52 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1Z9Pa_KndChuqQb_dqG6VS9p4dcNmxK4r/preview',
     title: '2026-12-03 - Grade 9 Geography Class Part 2'
   },
+    {
+    class: '11',
+    subject: 'History',
+    date: '2026-12-10',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1lYdhsAdGg5zk9ICDZDDrMVNYJq177l1o/preview',
+    title: '2026-12-10 - Grade 11 History Class Part 1'
+  },
+  {
+    class: '11',
+    subject: 'History',
+    date: '2026-12-10',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1yEVUsSc4MKlY0We9wOnPS6DvjvjZeai4/preview',
+    title: '2026-12-10 - Grade 11 History Class Part 2'
+  },
+  {
+    class: '11',
+    subject: 'History',
+    date: '2026-12-10',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1L18yjWJH94Ppb4lwma9PlizqjwIWLBZM/preview',
+    title: '2026-12-10 - Grade 11 History Class Part 3'
+  },
+  {
+    class: '9',
+    subject: 'Geography',
+    date: '2026-12-10',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1ie8TQaQHtdxAR_tUUaQnrCo0lB79ah1P/preview',
+    title: '2026-12-10 - Grade 9 Geography Class Part 1'
+  },
+  {
+    class: '9',
+    subject: 'Geography',
+    date: '2026-12-10',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1G77oABSrlLe9L5WrVdpB5tRmUwMxd-lh/preview',
+    title: '2026-12-10 - Grade 9 Geography Class Part 2'
+  },
+  {
+    class: '9',
+    subject: 'Geography',
+    date: '2026-12-10',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1fwf0b0qzkTfGailg7_QzlCg6xP6ypD4j/preview',
+    title: '2026-12-10 - Grade 9 Geography Class Part 3'
+  },
 ];
