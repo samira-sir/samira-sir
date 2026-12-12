@@ -15537,4 +15537,52 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1fwf0b0qzkTfGailg7_QzlCg6xP6ypD4j/preview',
     title: '2026-12-10 - Grade 9 Geography Class Part 3'
   },
+    {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-12',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1vW6aiChaHsFYLc00_M4ua90_mhXjTCeM/preview',
+    title: '2026-12-12 - Grade 10 History Class Part 1'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-12',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1pTP_Z9y7oB9A-EfgT6yXj5Ip6Qp8QmvK/preview',
+    title: '2026-12-12 - Grade 10 History Class Part 2'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-12',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1YJIvv9TfFLAL_890DP-77-wHA3hBUiJG/preview',
+    title: '2026-12-12 - Grade 10 History Class Part 3'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2026-12-11',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1-wsj2Voctu_LjpxGSfitWVL8RKh1OI1U/preview',
+    title: '2026-12-11 - Grade 11 History Paper Class Part 1'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2026-12-11',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1E4gP3pWsxj9og1h2b4CiIo_SVTDgVGzv/preview',
+    title: '2026-12-11 - Grade 11 History Paper Class Part 2'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2026-12-11',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1IDOQJ53QJrh3mi7OawIeTOef7JohYfPL/preview',
+    title: '2026-12-11 - Grade 11 History Paper Class Part 3'
+  },
 ];
