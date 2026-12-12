@@ -269,6 +269,7 @@ const credentials = {
   kashif: { password: '15112013', subjects: [{"name":"geography","grade":"9"}] },
   lelum: { password: 'lelum2013', subjects: [{"name":"history","grade":"9"}] },
   dewmi9: { password: 'Dewmi@2013', subjects: [{"name":"history","grade":"9"}] },
+  nesath: { password: '2013', subjects: [{"name":"history","grade":"9"}] },
   dinura: {
     password: "Bd7@Lr2%",
     subjects: [
