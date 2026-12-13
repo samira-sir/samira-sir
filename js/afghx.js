@@ -123,6 +123,7 @@ const credentials = {
   sayumi7: { password: 'Sayumi@2015', subjects: [{"name":"history","grade":"7"}] },
   ranidi: { password: 'ranidi@123', subjects: [{"name":"geography","grade":"7"}] },
   sadani: { password: '2015', subjects: [{"name":"history","grade":"7"}] },
+  kemitha: { password: 'kemi1234', subjects: [{"name":"history","grade":"7"}] },
   senuji: {
     password: "shiran",
     subjects: [
