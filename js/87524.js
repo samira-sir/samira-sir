@@ -15681,4 +15681,28 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1eekTR0S4FF1kgnMvKD4HLBUMOg_npBqi/preview',
     title: '2026-12-13 - Grade 8 History Class Part 3'
   },
+    {
+    class: '11',
+    subject: 'Geography',
+    date: '2026-12-14',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1xVaRK_H27VvlAX8bmllnRdXIVPrU3gA_/preview',
+    title: '2026-12-14 - Grade 11 Geography Class Part 1'
+  },
+  {
+    class: '11',
+    subject: 'Geography',
+    date: '2026-12-14',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1IeDCeyTfA7kcHmZXEp8vAFKTCX6g8MUM/preview',
+    title: '2026-12-14 - Grade 11 Geography Class Part 2'
+  },
+  {
+    class: '11',
+    subject: 'Geography',
+    date: '2026-12-14',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1U0L18XJ2l5st755czxmZKNwSD1GO7wDk/preview',
+    title: '2026-12-14 - Grade 11 Geography Class Part 3'
+  },
 ];
