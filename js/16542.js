@@ -1200,4 +1200,11 @@ const userMonthData = [
 { username: "senith", months: ["Dec"] },
   { username: "kemitha", months: ["Dec"] },
   { username: "ikitha", months: ["Dec"] },
+  { username: "harishadi", months: ["Nov"] },
+{ username: "minudi6", months: ["Dec"] },
+{ username: "nadun", months: ["Nov"] },
+{ username: "nishini", months: ["Nov"] },
+  { username: "nishini", months: ["sep"] },
+  { username: "nishini", months: ["Oct"] },
+{ username: "januth", months: ["Dec"] },
 ];
