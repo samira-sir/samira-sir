@@ -281,6 +281,7 @@ const credentials = {
   nesath: { password: '2013', subjects: [{"name":"history","grade":"9"}] },
   senith: { password: '1980', subjects: [{"name":"history","grade":"9"}] },
   vinuka: { password: '201382', subjects: [{"name":"history","grade":"9"}] },
+  uvidu: { password: '20130922', subjects: [{"name":"history","grade":"9"}] },
   dinura: {
     password: "Bd7@Lr2%",
     subjects: [
