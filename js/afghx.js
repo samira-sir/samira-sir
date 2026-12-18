@@ -483,7 +483,7 @@ const credentials = {
     ],
   },
   sandil: { password: 'sandil2011', subjects: [{"name":"history","grade":"11"},{ name: "history Paper", grade: 11 },] },
-  onal: { password: 'Onal2012', subjects: [{"name":"history","grade":"11"}] },
+  onal: { password: 'Onal2012', subjects: [{"name":"history","grade":"11"},{ name: "history Paper", grade: 11 },] },
 
 
 senudi: {
