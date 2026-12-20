@@ -282,9 +282,7 @@ const credentials = {
   senith: { password: '1980', subjects: [{"name":"history","grade":"9"}] },
   vinuka: { password: '201382', subjects: [{"name":"history","grade":"9"}] },
   uvidu: { password: '20130922', subjects: [{"name":"history","grade":"9"}] },
-  dinura: {
-    password: "Bd7@Lr2%",
-    subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
+  dinura: {password: "Bd7@Lr2%",subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   pranami: {
     password: "Pranami123",
     subjects: [{ name: "geography", grade: 10 }],
