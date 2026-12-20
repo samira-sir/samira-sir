@@ -297,7 +297,7 @@ const credentials = {
    shanudi: { password: "ABCDE", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
    adeesha: { password: "8585", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
    roshell: { password: "6300214", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
-  tisara: {password: "2007",subjects: [{ name: "history", grade: 10 },{ name: "geography", grade: 10 },],},
+  tisara: {password: "2007",subjects: [{ name: "history", grade: 10 }] },
   januth: { password: "2013", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   naveesha: { password: "20121010", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   kalani: { password: "777", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
