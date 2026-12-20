@@ -312,11 +312,7 @@ const credentials = {
   zuha: { password: "F@zahafirzan", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
    shanudi: { password: "ABCDE", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
    adeesha: { password: "8585", subjects: [{ name: "history", grade: 10 }] },
-  thambara: {
-    password: "2012udithma",
-    subjects: [{ name: "history", grade: 10 }],
-  },
-  roshell: { password: "6300214", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
+   roshell: { password: "6300214", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   tisara: {
     password: "2007",
     subjects: [
