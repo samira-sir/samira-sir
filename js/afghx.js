@@ -284,11 +284,7 @@ const credentials = {
   uvidu: { password: '20130922', subjects: [{"name":"history","grade":"9"}] },
   dinura: {
     password: "Bd7@Lr2%",
-    subjects: [
-      { name: "history", grade: 10 },
-      { name: "geography", grade: 10 },
-    ],
-  },
+    subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   pranami: {
     password: "Pranami123",
     subjects: [{ name: "geography", grade: 10 }],
