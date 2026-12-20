@@ -282,52 +282,31 @@ const credentials = {
   senith: { password: '1980', subjects: [{"name":"history","grade":"9"}] },
   vinuka: { password: '201382', subjects: [{"name":"history","grade":"9"}] },
   uvidu: { password: '20130922', subjects: [{"name":"history","grade":"9"}] },
+  
   dinura: {password: "Bd7@Lr2%",subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   pranami: {password: "Pranami123",subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   dulnitha: { password: "7777", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   januni: { password: "Hj2&Yx7%", subjects: [{ name: "history", grade: 10 }] },
   radheesha: { password: "rmr712", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
-  sadew: {
-    password: "sa@#dew",
-    subjects: [
-      { name: "history", grade: 10 },
-      { name: "geography", grade: 10 },
-    ],
-  },
+  sadew: {password: "sa@#dew",subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   kulsum: {password: "MKM2812",subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   chenul: { password: "Me7%Pq3@", subjects: [{ name: "history", grade: 10 }] },
   nawodya: { password: "1234", subjects: [{ name: "history", grade: 10 }] },
-   thaveesha: {
-    password: "Indunil@123",
-    subjects: [{ name: "geography", grade: 10 }],
-  },
-
-  kethsara: {
-    password: "ssc",
-    subjects: [
-      { name: "history", grade: 10 },
-      { name: "geography", grade: 10 },
-    ],
-  },
+  kethsara: {password: "ssc",subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   zuha: { password: "F@zahafirzan", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
    shanudi: { password: "ABCDE", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
-   adeesha: { password: "8585", subjects: [{ name: "history", grade: 10 }] },
+   adeesha: { password: "8585", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
    roshell: { password: "6300214", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
-  tisara: {
-    password: "2007",
-    subjects: [
-      { name: "history", grade: 10 },
-      { name: "geography", grade: 10 },
-    ],
-  },
+  tisara: {password: "2007",subjects: [{ name: "history", grade: 10 },{ name: "geography", grade: 10 },],},
   januth: { password: "2013", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   naveesha: { password: "20121010", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
-  kalani: { password: "777", subjects: [{ name: "history", grade: 10 }] },
+  kalani: { password: "777", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   lakni: { password: "lochana25", subjects: [{ name: "history", grade: 10 }] },
    krishal: { password: 'Krishal2012', subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   sajeevi: { password: '23456', subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   chamiru: { password: '2012', subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   manuli: { password: 'manuli', subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
+  
   dheemantha: { password: '20110910', subjects: [{"name":"history","grade":"11"}] },
   sadil: {
     password: "123456",
