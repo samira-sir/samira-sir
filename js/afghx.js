@@ -287,7 +287,7 @@ const credentials = {
     password: "Pranami123",
     subjects: [{ name: "geography", grade: 10 }],
   },
-  dulnitha: { password: "7777", subjects: [{ name: "history", grade: 10 }] },
+  dulnitha: { password: "7777", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   januni: { password: "Hj2&Yx7%", subjects: [{ name: "history", grade: 10 }] },
   radheesha: { password: "rmr712", subjects: [{ name: "history", grade: 10 }] },
   sadew: {
@@ -297,13 +297,7 @@ const credentials = {
       { name: "geography", grade: 10 },
     ],
   },
-  kulsum: {
-    password: "MKM2812",
-    subjects: [
-      { name: "geography", grade: 10 },
-      { name: "history", grade: 10 },
-    ],
-  },
+  kulsum: {password: "MKM2812",subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   chenul: { password: "Me7%Pq3@", subjects: [{ name: "history", grade: 10 }] },
   nawodya: { password: "1234", subjects: [{ name: "history", grade: 10 }] },
    thaveesha: {
@@ -325,7 +319,7 @@ const credentials = {
     password: "2012udithma",
     subjects: [{ name: "history", grade: 10 }],
   },
-  roshell: { password: "6300214", subjects: [{ name: "history", grade: 10 }] },
+  roshell: { password: "6300214", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   tisara: {
     password: "2007",
     subjects: [
@@ -333,8 +327,8 @@ const credentials = {
       { name: "geography", grade: 10 },
     ],
   },
-  januth: { password: "2013", subjects: [{ name: "history", grade: 10 }] },
-  naveesha: { password: "20121010", subjects: [{ name: "history", grade: 10 }] },
+  januth: { password: "2013", subjects:  [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
+  naveesha: { password: "20121010", subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
   kalani: { password: "777", subjects: [{ name: "history", grade: 10 }] },
   lakni: { password: "lochana25", subjects: [{ name: "history", grade: 10 }] },
    krishal: { password: 'Krishal2012', subjects: [{ name: "history", grade: 10 },{ name: "history Paper", grade: 10 },] },
