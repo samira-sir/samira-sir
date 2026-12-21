@@ -131,6 +131,7 @@ const credentials = {
   lithmaka : { password: 'Manu0305', subjects: [{"name":"history","grade":"7"},{"name":"geography","grade":"7"}] },
   thinaya: { password: '2016121', subjects: [{"name":"history","grade":"7"}] },
   dahamlee : { password: '1234', subjects: [{"name":"history","grade":"7"}] },
+  thamindu : { password: '2015', subjects: [{"name":"history","grade":"7"}] },
   senuji: {
     password: "shiran",
     subjects: [
