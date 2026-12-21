@@ -132,6 +132,7 @@ const credentials = {
   thinaya: { password: '2016121', subjects: [{"name":"history","grade":"7"}] },
   dahamlee : { password: '1234', subjects: [{"name":"history","grade":"7"}] },
   thamindu : { password: '2015', subjects: [{"name":"history","grade":"7"}] },
+  dinagi: { password: 'ganga123', subjects: [{"name":"history","grade":"7"}] },
   senuji: {
     password: "shiran",
     subjects: [
