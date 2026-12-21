@@ -15905,4 +15905,44 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1v8SkFLh9ujzchheGNMk3tKU8mAsjeUhz/preview',
     title: '2026-12-19 - Grade 7 Geography Class Part 2'
   },
+    {
+    class: '8',
+    subject: 'History',
+    date: '2026-12-20',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1-1XUj2FoWWe3K7eGqRW9ZGd1dhsSPjwN/preview',
+    title: '2026-12-20 - Grade 8 History Class Part 1'
+  },
+  {
+    class: '8',
+    subject: 'History',
+    date: '2026-12-20',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1SAyLaEPHNef-Fj70sNmESXlILVf17LqX/preview',
+    title: '2026-12-20 - Grade 8 History Class Part 2'
+  },
+  {
+    class: '8',
+    subject: 'History',
+    date: '2026-12-20',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1DswCko8vknSphPCE0uoI16-g0DO1HLoa/preview',
+    title: '2026-12-20 - Grade 8 History Class Part 3'
+  },
+  {
+    class: '8',
+    subject: 'Geography',
+    date: '2026-12-20',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1QPWgBeOOHjoj5XlGxuiAZmJAW5xwbGhB/preview',
+    title: '2026-12-20 - Grade 8 Geography Class Part 1'
+  },
+  {
+    class: '8',
+    subject: 'Geography',
+    date: '2026-12-20',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1JjcM-Fo7B_gLW2MPYMxqdm_slOpuQv2h/preview',
+    title: '2026-12-20 - Grade 8 Geography Class Part 2'
+  },
 ];
