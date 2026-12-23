@@ -15985,4 +15985,28 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1IDbmnI2-4KXGQXCvBU-JADZJtN0EvoVF/preview',
     title: '2026-12-21 - Grade 11 Geography Class Part 3'
   },
+    {
+    class: '7',
+    subject: 'History',
+    date: '2026-12-22',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1BpDfxGWAVOvhVjsiPVYSIqgj6oEajmW7/preview',
+    title: '2026-12-22 - Grade 7 History Class Part 1'
+  },
+  {
+    class: '7',
+    subject: 'History',
+    date: '2026-12-22',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1ljpfV0seKNVcltavLWOJI8AAUqs578MI/preview',
+    title: '2026-12-22 - Grade 7 History Class Part 2'
+  },
+  {
+    class: '7',
+    subject: 'History',
+    date: '2026-12-22',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1h2xH2MZl2yzXFgLrW4FtMq7JymTUhMCf/preview',
+    title: '2026-12-22 - Grade 7 History Class Part 3'
+  },
 ];
