@@ -143,10 +143,8 @@ const credentials = {
     password: "kemi1234",
     subjects: [{ name: "history", grade: "7" }],
   },
-  ikitha: {
-    password: "ikithadevapriya94",
-    subjects: [{ name: "history", grade: "7" }],
-  },
+
+ikitha: { password: "ikithadevapriya94", subjects: [{ name: "history", grade: 7 }] },
   lithmaka: {
     password: "Manu0305",
     subjects: [
