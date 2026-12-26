@@ -332,7 +332,7 @@ const credentials = {
   },
   kashif: {
     password: "15112013",
-    subjects: [{ name: "geography", grade: 9 }],
+    subjects: [{ name: "history", grade: 9 }],
   },
   lelum: { password: "lelum2013", subjects: [{ name: "history", grade: 9 }] },
   dewmi9: {
