@@ -16009,4 +16009,28 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1h2xH2MZl2yzXFgLrW4FtMq7JymTUhMCf/preview',
     title: '2026-12-22 - Grade 7 History Class Part 3'
   },
+    {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-26',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1b3h9A3K-rLM-opg4aOBbc-JvAmnG3xiM/preview',
+    title: '2026-12-26 - Grade 10 History Class Part 1'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-26',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1drFVUgRm173NnzojFnGT98QzQHPqL55v/preview',
+    title: '2026-12-26 - Grade 10 History Class Part 2'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2026-12-26',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1oiVlHYBB7VO-PM7_fb-fMZMEUSanMsXH/preview',
+    title: '2026-12-26 - Grade 10 History Class Part 3'
+  },
 ];
