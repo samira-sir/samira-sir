@@ -581,21 +581,7 @@ const credentials = {
   },
   niduka: { password: "nidu1212", subjects: [{ name: "history", grade: 11 }] },
   kenuli: { password: "1520", subjects: [{ name: "geography", grade: 11 }] },
-  senumitha: {
-    password: "senumitha123",
-    subjects: [
-      { name: "history", grade: 11 },
-      { name: "geography", grade: 11 },
-      { name: "history Paper", grade: 11 },
-    ],
-  },
-  kavishka: {
-    password: "Kavishka@2011",
-    subjects: [
-      { name: "history", grade: 11 },
-      { name: "history Paper", grade: 11 },
-    ],
-  },
+  kavishka: {password: "Kavishka@2011",subjects: [{ name: "history", grade: 11 },{ name: "history Paper", grade: 11 },],},
 
   shavidya: {
     password: "shavidya27",
