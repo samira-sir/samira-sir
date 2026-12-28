@@ -16033,4 +16033,28 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1oiVlHYBB7VO-PM7_fb-fMZMEUSanMsXH/preview',
     title: '2026-12-26 - Grade 10 History Class Part 3'
   },
+    {
+    class: '8',
+    subject: 'History',
+    date: '2026-12-27',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1aa96aC8RQjF0uPFwuUGqdB1j67mW_2rC/preview',
+    title: '2026-12-27 - Grade 8 History Class Part 1'
+  },
+  {
+    class: '8',
+    subject: 'History',
+    date: '2026-12-27',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1F19HWZOGRZyezBYLHhMTm3n2r2RkDrIP/preview',
+    title: '2026-12-27 - Grade 8 History Class Part 2'
+  },
+  {
+    class: '8',
+    subject: 'History',
+    date: '2026-12-27',
+    month: 'December',
+    video: 'https://drive.google.com/file/d/1jrqJDzduA79ZQnz9oH_jnb4PcDBvAs0H/preview',
+    title: '2026-12-27 - Grade 8 History Class Part 3'
+  },
 ];
