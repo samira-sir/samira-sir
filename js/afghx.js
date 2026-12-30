@@ -479,8 +479,8 @@ const credentials = {
   sasvidu: {
     password: "sasvidu",
     subjects: [{ name: "geography", grade: 10 }],
-    hashari : { password: '11593', subjects: [{"name":"history","grade":"10"}] },
-  },
+     },
+   hashari : { password: '11593', subjects: [{"name":"history","grade":"10"}] },
   dheemantha: {
     password: "20110910",
     subjects: [{ name: "history", grade: 11 }],
