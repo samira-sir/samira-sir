@@ -283,14 +283,8 @@ const credentials = {
       { name: "geography", grade: 9 },
     ],
   },
-  adrianna: {
-    password: "Adrianna@2013",
-    subjects: [
-      { name: "history", grade: 9 },
-      { name: "geography", grade: 9 },
-    ],
-  },
-  ranul: { password: "2013", subjects: [{ name: "history", grade: 9 }] },
+  adrianna: {password: "Adrianna@2013",subjects: [{ name: "history", grade: 9 },{ name: "geography", grade: 9 },],},
+  ranul: { password: "2013", subjects: [{ name: "history", grade: 9 },{ name: "geography", grade: 9 },],},
   seneth: { password: "a1b2cd", subjects: [{ name: "history", grade: 9 }] },
   inudi: { password: "INUDI9090", subjects: [{ name: "history", grade: 9 }] },
   ashvini: { password: "12345", subjects: [{ name: "history", grade: 9 }] },
