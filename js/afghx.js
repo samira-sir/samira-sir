@@ -82,7 +82,7 @@ const credentials = {
     ],
   },
   dinsara: { password: "123456", subjects: [{ name: "history", grade: 7 }] },
-  omashi: { password: "omashi135", subjects: [{ name: "history", grade: 7 }] },
+  omashi: { password: "omashi135", subjects: [ { name: "geography", grade: 7 },{ name: "history", grade: 7 }] },
   manaram: {
     password: "Nalaka2014M",
     subjects: [
