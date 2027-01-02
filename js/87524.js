@@ -951,4 +951,76 @@ const videoLinks = [
     video: 'https://drive.google.com/file/d/1WlHbvQf31VemzEoxb3yXsvzj6ocjBrZ8/preview',
     title: '2026-12-31 - Grade 9 Geography Class Part 2'
   },
+      {
+    class: '11',
+    subject: 'History Paper',
+    date: '2027-01-01',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/18hPr0IuM0eIm6k3z5rYEaeJ0z5TK3xPt/preview',
+    title: '2027-01-01 - Grade 11 History Paper Class Part 1'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2027-01-01',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/12gvCc7acuMdzNa5nBiUBErZ1dUiOfKYW/preview',
+    title: '2027-01-01 - Grade 11 History Paper Class Part 2'
+  },
+  {
+    class: '11',
+    subject: 'History Paper',
+    date: '2027-01-01',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1cLM1HaaTGUtwaSBkK1B710vCOrvyoRtA/preview',
+    title: '2027-01-01 - Grade 11 History Paper Class Part 3'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2027-01-01',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1FX8b2kRL2FE0tOp-GpAnPcOQmeUx1Uzp/preview',
+    title: '2027-01-01 - Grade 10 History Class Part 1'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2027-01-01',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1F53c44qFou34ioGw-Y0d01k8FPIQzndd/preview',
+    title: '2027-01-01 - Grade 10 History Class Part 2'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2027-01-01',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1jmHI2xmu2k_nKgBeCQ5WoY2UzJv9duKg/preview',
+    title: '2027-01-01 - Grade 10 History Class Part 3'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2027-01-02',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1sGOADy_TdkxUMrfj8_ZQR-7TnokNDxgi/preview',
+    title: '2027-01-02 - Grade 10 History Class Part 1'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2027-01-02',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1AFjOrLP_nrT3RzwR3_vfrr9LMf9H_2oq/preview',
+    title: '2027-01-02 - Grade 10 History Class Part 2'
+  },
+  {
+    class: '10',
+    subject: 'History',
+    date: '2027-01-02',
+    month: 'January',
+    video: 'https://drive.google.com/file/d/1nlaRWx4tZ346yosr673OEaT8IxgMG8R1/preview',
+    title: '2027-01-02 - Grade 10 History Class Part 3'
+  },
 ];
