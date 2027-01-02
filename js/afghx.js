@@ -163,6 +163,13 @@ const credentials = {
   thamindu: { password: "2015", subjects: [{ name: "history", grade: 7 }] },
   dinagi: { password: "ganga123", subjects: [{ name: "history", grade: 7 }] },
   malinsa: { password: 'BrunoMax', subjects: [{"name":"history","grade":"7"}] },
+    senuka: {
+    password: "senuka123",
+    subjects: [
+      { name: "history", grade: 7 },
+      { name: "geography", grade: 7 },
+    ],
+  },
   senuji: {
     password: "shiran",
     subjects: [
